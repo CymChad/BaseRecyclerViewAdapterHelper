@@ -17,7 +17,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        minSdk = 19
+        minSdk = 21
 
         consumerProguardFiles("proguard-rules.pro")
     }
